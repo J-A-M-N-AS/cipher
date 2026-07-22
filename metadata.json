@@ -1,0 +1,6 @@
+{
+  "name": "Caesar Cipher",
+  "description": "A clean, responsive Caesar cipher encryption and decryption tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

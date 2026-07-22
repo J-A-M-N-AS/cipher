@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;900&display=swap');
+
+@theme {
+  --color-bg: #050505;
+  --color-surface: #111114;
+  --color-accent: #00ff88;
+  --color-accent-dim: #004422;
+  --color-text-main: #e0e0e0;
+  --color-text-dim: #707075;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+  --font-sans: 'Inter', sans-serif;
+}
+
+:root {
+  --bg: #050505;
+  --surface: #111114;
+  --accent: #00ff88;
+  --accent-dim: #004422;
+  --text: #e0e0e0;
+  --text-dim: #707075;
+  --f-mono: 'JetBrains Mono', 'Courier New', monospace;
+  --f-sans: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--f-sans);
+}
+
+.glass {
+  background: rgba(20, 20, 22, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.app-container-bg {
+  background: radial-gradient(circle at 0% 0%, var(--accent-dim) 0%, transparent 40%),
+              radial-gradient(circle at 100% 100%, #1a1130 0%, transparent 40%);
+}
+
+.cipher-wheel {
+  border: 2px dashed var(--accent);
+}
+.cipher-wheel::after {
+  content: attr(data-label);
+  font-family: var(--f-mono);
+  font-size: 10px;
+  color: var(--accent);
+  position: absolute;
+}
